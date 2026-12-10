@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50%:1e3a8a,100%:06b6d4&text=Umar%20Khan&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=MERN%20Stack%20%26%20Next.js%20Developer&descAlignY=58&descSize=20&animation=fadeIn" alt="Umar Khan banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50%:1e3a8a,100%:06b6d4&text=Umar%20Khan&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=MERN%20Stack%20and%20Next.js%20Developer&descAlignY=58&descSize=20" alt="Umar Khan banner" />
 
 <a href="https://github.com/umarkhan905">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Full-stack+developer+%7C+MERN+%2B+Next.js;Building+fast%2C+scalable+web+apps;TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;Open+to+collaborate+on+new+technologies" alt="Typing animation" />
@@ -33,19 +33,25 @@ I'm Umar, a **MERN Stack and Next.js developer** who enjoys turning ideas into p
 ### 🚀 Featured projects
 
 <div align="center">
-  <a href="https://github.com/umarkhan905/Mern-Real-Estate-Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umarkhan905&repo=Mern-Real-Estate-Website&theme=tokyonight&hide_border=true" alt="Real estate app" /></a>
-  <a href="https://github.com/umarkhan905/Collaborative-Job-Portal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umarkhan905&repo=Collaborative-Job-Portal&theme=tokyonight&hide_border=true" alt="Job portal" /></a>
-  <br/>
-  <a href="https://github.com/umarkhan905/candidate-management-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umarkhan905&repo=candidate-management-system&theme=tokyonight&hide_border=true" alt="Candidate management system" /></a>
-  <a href="https://github.com/umarkhan905/Mern_Nextflix_Clone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umarkhan905&repo=Mern_Nextflix_Clone&theme=tokyonight&hide_border=true" alt="Netflix clone" /></a>
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| [**Mern-Real-Estate-Website**](https://github.com/umarkhan905/Mern-Real-Estate-Website) | Real estate marketplace | MERN, Tailwind CSS |
+| [**Collaborative-Job-Portal**](https://github.com/umarkhan905/Collaborative-Job-Portal) | Job portal with collaboration | TypeScript |
+| [**candidate-management-system**](https://github.com/umarkhan905/candidate-management-system) | Candidate tracking app ([live](https://candidate-management-system-gules.vercel.app)) | TypeScript, Vercel |
+| [**Mern_Nextflix_Clone**](https://github.com/umarkhan905/Mern_Nextflix_Clone) | Netflix-style streaming UI | MERN |
+
+<a href="https://github.com/umarkhan905?tab=repositories">Browse all repositories →</a>
+
 </div>
 
-### 📊 GitHub stats
+### 📊 GitHub at a glance
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=umarkhan905&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarkhan905&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-  <br/>
+  <img src="https://img.shields.io/github/followers/umarkhan905?label=Followers&style=for-the-badge&color=1e3a8a&labelColor=0f172a" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/umarkhan905?label=Stars&style=for-the-badge&color=0e7490&labelColor=0f172a" alt="Stars" />
+  <img src="https://img.shields.io/badge/Public%20repos-30%2B-06b6d4?style=for-the-badge&labelColor=0f172a" alt="Repos" />
+  <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=umarkhan905&theme=tokyonight&hide_border=true" alt="Streak stats" />
 </div>
 
