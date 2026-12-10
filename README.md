@@ -1,65 +1,66 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50%:1e3a8a,100%:06b6d4&text=Umar%20Khan&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=MERN%20Stack%20and%20Next.js%20Developer&descAlignY=58&descSize=20" alt="Umar Khan banner" />
+<img src="assets/hero.svg" width="100%" alt="Umar Khan - MERN Stack and Next.js Developer" />
 
-<a href="https://github.com/umarkhan905">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Full-stack+developer+%7C+MERN+%2B+Next.js;Building+fast%2C+scalable+web+apps;TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;Open+to+collaborate+on+new+technologies" alt="Typing animation" />
-</a>
+</div>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=umarkhan905&label=Profile%20views&color=0e7490&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/umarkhan905?label=Followers&style=flat-square&color=1e3a8a" alt="Followers" />
+<img src="assets/h-about.svg" width="100%" alt="About" />
 
-</div>
+<img src="assets/terminal.svg" width="100%" alt="whoami: Umar Khan, MERN stack and Next.js developer. Building full-stack apps with Next.js, TypeScript, Node.js and MongoDB." />
 
----
+<br/>
 
-### 👋 About me
+<img src="assets/pillars.svg" width="100%" alt="Full-stack, AI-curious, collaborative" />
 
-I'm Umar, a **MERN Stack and Next.js developer** who enjoys turning ideas into polished, production-ready web apps. I'm eager to collaborate and work with new technologies.
+<br/>
 
-- 🔭 Building full-stack apps with **Next.js, TypeScript, Node.js and MongoDB**
-- 🤖 Exploring **AI integrations** in web products
-- 💬 Ask me about: React, Next.js, REST APIs, Express, and shipping to Vercel
-- ⚡ I care about: clean code, good UX, and delivering on time
+<img src="assets/h-stack.svg" width="100%" alt="Tech stack" />
 
-### 🛠️ Tech stack
+<img src="assets/g-frontend.svg" width="100%" alt="Frontend" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" />
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,express,mongodb,tailwind,git,github,docker,vercel,vscode&theme=dark" alt="Tech stack" />
-</div>
+<img src="assets/g-backend.svg" width="100%" alt="Backend and data" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman&theme=dark" alt="Node.js, Express, MongoDB, Postman" />
+</p>
 
-### 🚀 Featured projects
+<img src="assets/g-tools.svg" width="100%" alt="Tools and deployment" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode&theme=dark" alt="Git, GitHub, Docker, Vercel, VS Code" />
+</p>
 
-<div align="center">
+<br/>
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| [**Mern-Real-Estate-Website**](https://github.com/umarkhan905/Mern-Real-Estate-Website) | Real estate marketplace | MERN, Tailwind CSS |
-| [**Collaborative-Job-Portal**](https://github.com/umarkhan905/Collaborative-Job-Portal) | Job portal with collaboration | TypeScript |
-| [**candidate-management-system**](https://github.com/umarkhan905/candidate-management-system) | Candidate tracking app ([live](https://candidate-management-system-gules.vercel.app)) | TypeScript, Vercel |
-| [**Mern_Nextflix_Clone**](https://github.com/umarkhan905/Mern_Nextflix_Clone) | Netflix-style streaming UI | MERN |
+<img src="assets/h-projects.svg" width="100%" alt="Featured projects" />
 
-<a href="https://github.com/umarkhan905?tab=repositories">Browse all repositories →</a>
+<p align="center">
+  <a href="https://github.com/umarkhan905/Mern-Real-Estate-Website"><img src="assets/p-realestate.svg" width="49%" alt="Real Estate Platform" /></a>
+  <a href="https://github.com/umarkhan905/Collaborative-Job-Portal"><img src="assets/p-jobportal.svg" width="49%" alt="Collaborative Job Portal" /></a>
+  <br/>
+  <a href="https://github.com/umarkhan905/candidate-management-system"><img src="assets/p-cms.svg" width="49%" alt="Candidate Management" /></a>
+  <a href="https://github.com/umarkhan905/Mern_Nextflix_Clone"><img src="assets/p-netflix.svg" width="49%" alt="Netflix Clone" /></a>
+</p>
 
-</div>
+<br/>
 
-### 📊 GitHub at a glance
+<img src="assets/h-activity.svg" width="100%" alt="Activity" />
 
-<div align="center">
-  <img src="https://img.shields.io/github/followers/umarkhan905?label=Followers&style=for-the-badge&color=1e3a8a&labelColor=0f172a" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/umarkhan905?label=Stars&style=for-the-badge&color=0e7490&labelColor=0f172a" alt="Stars" />
-  <img src="https://img.shields.io/badge/Public%20repos-30%2B-06b6d4?style=for-the-badge&labelColor=0f172a" alt="Repos" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=umarkhan905&theme=tokyonight&hide_border=true" alt="Streak stats" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=umarkhan905&theme=dark&background=0E1521&border=1B2738&stroke=1B2738&ring=22D3EE&fire=8B5CF6&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=22D3EE&sideLabels=7D8A9C&dates=7D8A9C&hide_border=false&card_width=840" alt="GitHub contribution streak" />
+</p>
 
-### 🤝 Let's connect
+<br/>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/umarkhan905"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/umarkhan905"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
-</div>
+<img src="assets/h-connect.svg" width="100%" alt="Connect" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:06b6d4,50%:1e3a8a,100%:0f172a" alt="footer" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/umarkhan905"><img src="assets/b-linkedin.svg" height="48" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/umarkhan905"><img src="assets/b-github.svg" height="48" alt="GitHub" /></a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="" />
