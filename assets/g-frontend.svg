@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset=".5" stop-color="#1b2738" stop-opacity="1"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".55"/></linearGradient>
+
+</defs>
+<circle cx="5" cy="14" r="3" fill="url(#g)"/>
+<text x="18" y="18" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#7d8a9c" textLength="80" lengthAdjust="spacing">FRONTEND</text>
+<rect x="112" y="13.5" width="788" height="1" fill="#1b2738"/>
+</svg>

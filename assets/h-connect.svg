@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" fill="none">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset=".5" stop-color="#1b2738" stop-opacity="1"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".55"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset=".6" stop-color="#8b5cf6" stop-opacity=".25"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y="4.5" width="35" height="35" rx="10" fill="url(#g)" fill-opacity=".12" stroke="url(#g)" stroke-opacity=".6"/>
+<g transform="translate(9 13) scale(0.75)" stroke="#22d3ee" stroke-width="2.4000000000000004" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></g>
+<text x="56" y="28.5" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#e6edf3" textLength="91" lengthAdjust="spacing">CONNECT</text>
+<rect x="165" y="21.5" width="691" height="1.5" rx=".75" fill="url(#ln)"/>
+<text x="900" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" fill="#3a485c">05</text>
+</svg>
